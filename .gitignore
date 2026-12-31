@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+/.vs/
+/backup-touch-lift-review/
+/glidekey-upstream/
+/GlideKey-1.0.0-official/
+/SurfaceKeyboard-win-x64/
+/release/
+/trials/
+/*.zip
+/*.lnk
+/*.html
+/dotnet-10-upgrade.diff
+/啟動 SurfaceKeyboard.cmd
+/一鍵測試.cmd
+/一鍵驗收.cmd
