@@ -60,7 +60,7 @@ dotnet publish cs/GlideKey.csproj -c Release -r win-x64 --self-contained true -p
 
 ## License & Acknowledgments
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for full upstream attributions.
 
 - Built on the input-injection core of [GlideKey](https://github.com/Apposite245/glidekey) by Apposite245 (MIT License).
 - Built-in Zhuyin lexicon data (`cs/assets/zhuyin.tsv.gz`) from [openvanilla/McBopomofo](https://github.com/openvanilla/McBopomofo) by Mengjuei Hsieh et al. (MIT License).
